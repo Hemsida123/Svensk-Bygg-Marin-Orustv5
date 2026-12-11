@@ -1,0 +1,37 @@
+{
+  "content_pages": 14,
+  "legacy_redirects": 5,
+  "browser_page_checks": 42,
+  "widths_all_content_pages": [
+    1440,
+    390,
+    320
+  ],
+  "additional_home_widths": [
+    600,
+    768,
+    1000,
+    1024,
+    1280,
+    1920
+  ],
+  "missing_local_assets": 0,
+  "broken_images": 0,
+  "horizontal_overflow": 0,
+  "javascript_errors": 0,
+  "functional_checks": [
+    "Mobile menu and Escape",
+    "Map place selection updates panel and selected state",
+    "Season tab switches panel",
+    "Gallery and ArrowRight",
+    "Form preview opens with correct mailto; no email sent",
+    "Legacy redirect reaches byggnation.html",
+    "Reduced motion"
+  ],
+  "limits": [
+    "Form composes an email in visitor mail application; no server submission.",
+    "Hero is a licensed west-coast photograph by Ferhat Deniz Fors from Stora Rävholmen, Gothenburg; not a company project.",
+    "Map is a simplified geographic overview, not a nautical chart or exact business address."
+  ],
+  "uniform_photo_frames": "3:2, browser verified for all matching gallery/service/season images at 1440,390,320"
+}

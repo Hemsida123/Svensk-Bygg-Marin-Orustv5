@@ -1,0 +1,11 @@
+SVENSK BYGG & MARIN · ORUST
+
+Ladda upp hela ZIP-innehållet till GitHub Pages eller ett statiskt webbhotell. index.html ligger direkt i roten. Behåll assets, alla HTML-sidor, CSS och JS. Inget byggsteg krävs.
+
+Detta är en granskningsversion med noindex. Se över robots, canonical, sitemap och domän innan skarp publicering.
+
+Kontaktformuläret förhandsgranskar förfrågan och öppnar besökarens e-postapp. Besökaren skickar själv mejlet. Ingen serverleverans ingår.
+
+Kartdata är från OpenStreetMap. Behåll attribution och bildkallor.html. Kartan visar orter och ska inte användas för navigation till anläggningen eller som sjökort.
+
+Projektbilder och företagsuppgifter kommer från användarens ursprungliga webbplats. Hero: Ferhat Deniz Fors, Unsplash, miljöbild av Stora Rävholmen i Göteborgs skärgård. Orust kväll: Carl Malmer, Unsplash. Källor och licenser finns på bildkallor.html.
